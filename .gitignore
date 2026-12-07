@@ -1,3 +1,8 @@
 # Keep personal documents (CVs, IDs, etc.) out of the public repo
 *.docx
 *.doc
+
+# Keep local agent & Naml workspace folders out of the public GitHub Pages repo
+.agents/
+AAA-site-Management-Space/
+AAA-site-Work-Space/
