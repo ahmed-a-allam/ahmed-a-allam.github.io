@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="style.css?v=2">
+  <link rel="stylesheet" href="style.css?v=3">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -459,88 +459,147 @@
         <p class="section-intro" data-lang="en">Pragmatic, lightweight AI agent skills (<code>SKILL.md</code>) for academic, communication, and productivity workflows — available as direct GitHub Releases.</p>
         <p class="section-intro" data-lang="ar">مهارات عملية وخفيفة لوكلاء الذكاء الاصطناعي (<bdi><code>SKILL.md</code></bdi>) للبحث الأكاديمي والتواصل والإنتاجية — متاحة للتحميل المباشر عبر إصدارات <bdi>GitHub</bdi>.</p>
 
-        <div class="cards">
-          <article class="card">
-            <p class="card-meta"><span data-lang="en">AI Skill · Academic · v1.0.0</span><span data-lang="ar">مهارة ذكاء اصطناعي · أكاديمي · <bdi>v1.0.0</bdi></span></p>
+        <div class="skill-filters" role="group" aria-label="Filter AI skills by category">
+          <button class="filter-pill" type="button" data-skill-filter="all" aria-pressed="true">
+            <span data-lang="en">All</span><span data-lang="ar">الكل</span>
+            <span class="filter-count">8</span>
+          </button>
+          <button class="filter-pill" type="button" data-skill-filter="academic" aria-pressed="false">
+            <span data-lang="en">Academic &amp; Research</span><span data-lang="ar">الأبحاث والدراسة</span>
+            <span class="filter-count">2</span>
+          </button>
+          <button class="filter-pill" type="button" data-skill-filter="obsidian" aria-pressed="false">
+            <span data-lang="en">Obsidian &amp; Knowledge</span><span data-lang="ar">المعرفة و<bdi>Obsidian</bdi></span>
+            <span class="filter-count">2</span>
+          </button>
+          <button class="filter-pill" type="button" data-skill-filter="productivity" aria-pressed="false">
+            <span data-lang="en">Productivity &amp; Writing</span><span data-lang="ar">الإنتاجية والكتابة</span>
+            <span class="filter-count">3</span>
+          </button>
+          <button class="filter-pill" type="button" data-skill-filter="system" aria-pressed="false">
+            <span data-lang="en">System &amp; Windows</span><span data-lang="ar">النظام وويندوز</span>
+            <span class="filter-count">1</span>
+          </button>
+        </div>
+
+        <div class="cards" id="ai-skills-grid">
+          <article class="card" data-skill-cat="academic">
+            <div class="skill-card-head">
+              <span class="badge"><span data-lang="en">Academic &amp; Research</span><span data-lang="ar">الأبحاث والدراسة</span></span>
+              <span class="skill-version" dir="ltr">v1.0.0</span>
+            </div>
             <h3><span data-lang="en">Academic Email Adviser</span><span data-lang="ar">مستشار البريد الأكاديمي (<bdi>Academic Email Adviser</bdi>)</span></h3>
             <p data-lang="en">Predatory journal triage and evidence-based academic email strategist that verifies ISSNs and Scopus/WoS quartiles safely.</p>
             <p data-lang="ar">فرز المجلات المشبوهة والتحقق من معرّفات <bdi>ISSN</bdi> وتصنيفات <bdi>Scopus/WoS</bdi> بأمان، وصياغة رسائل أكاديمية احترافية.</p>
-            <ul class="tags" dir="ltr"><li>SKILL.md</li><li>Academic</li><li>Journals</li><li>Email</li></ul>
+            <ul class="tags" dir="ltr"><li>Academic</li><li>Journals</li><li>Email</li></ul>
             <p class="card-link">
               <a class="btn btn-primary" href="https://github.com/ahmed-a-allam/ai-skills/releases/download/academic-email-adviser-v1.0.0/academic-email-adviser.zip" target="_blank" rel="noopener"><span data-lang="en">Download</span><span data-lang="ar">تحميل</span></a>
               <a class="btn btn-ghost" href="https://github.com/ahmed-a-allam/ai-skills/releases/tag/academic-email-adviser-v1.0.0" target="_blank" rel="noopener">GitHub</a>
             </p>
           </article>
 
-          <article class="card">
-            <p class="card-meta"><span data-lang="en">AI Skill · Knowledge · v1.0.0</span><span data-lang="ar">مهارة ذكاء اصطناعي · معرفة · <bdi>v1.0.0</bdi></span></p>
-            <h3><span data-lang="en">Obsidian Lecture Map</span><span data-lang="ar">خريطة المحاضرات لـ <bdi>Obsidian</bdi></span></h3>
-            <p data-lang="en">Converts raw Arabic or bilingual lecture transcripts into structured Obsidian notes with Callouts, tables, and quote safety.</p>
-            <p data-lang="ar">تحوّل نصوص المحاضرات العربية وثنائية اللغة إلى ملاحظات <bdi>Obsidian</bdi> منظّمة مع حفظ صوت المتحدث وسلامة الاقتباسات.</p>
-            <ul class="tags" dir="ltr"><li>SKILL.md</li><li>Obsidian</li><li>Arabic</li><li>Lectures</li></ul>
-            <p class="card-link">
-              <a class="btn btn-primary" href="https://github.com/ahmed-a-allam/ai-skills/releases/download/obsidian-lecture-map-v1.0.0/obsidian-lecture-map.zip" target="_blank" rel="noopener"><span data-lang="en">Download</span><span data-lang="ar">تحميل</span></a>
-              <a class="btn btn-ghost" href="https://github.com/ahmed-a-allam/ai-skills/releases/tag/obsidian-lecture-map-v1.0.0" target="_blank" rel="noopener">GitHub</a>
-            </p>
-          </article>
-
-          <article class="card">
-            <p class="card-meta"><span data-lang="en">AI Skill · Bioinformatics · v1.0.0</span><span data-lang="ar">مهارة ذكاء اصطناعي · معلوماتية حيوية · <bdi>v1.0.0</bdi></span></p>
+          <article class="card" data-skill-cat="academic">
+            <div class="skill-card-head">
+              <span class="badge"><span data-lang="en">Academic &amp; Research</span><span data-lang="ar">الأبحاث والدراسة</span></span>
+              <span class="skill-version" dir="ltr">v1.0.0</span>
+            </div>
             <h3><span data-lang="en">Bioinfo Study Notes</span><span data-lang="ar">ملاحظات دراسة المعلوماتية الحيوية</span></h3>
             <p data-lang="en">Synthesizes bioinformatics lectures and RNA-seq codebases into structured Obsidian study guides with explicit gap markers.</p>
             <p data-lang="ar">تلخّص محاضرات المعلوماتية الحيوية وأكواد <bdi>RNA-seq</bdi> في أدلة دراسية منظمة لـ <bdi>Obsidian</bdi> دون اختلاق تفاصيل.</p>
-            <ul class="tags" dir="ltr"><li>SKILL.md</li><li>Bioinformatics</li><li>RNA-seq</li><li>Obsidian</li></ul>
+            <ul class="tags" dir="ltr"><li>Bioinformatics</li><li>RNA-seq</li><li>Obsidian</li></ul>
             <p class="card-link">
               <a class="btn btn-primary" href="https://github.com/ahmed-a-allam/ai-skills/releases/download/bioinfo-study-notes-v1.0.0/bioinfo-study-notes.zip" target="_blank" rel="noopener"><span data-lang="en">Download</span><span data-lang="ar">تحميل</span></a>
               <a class="btn btn-ghost" href="https://github.com/ahmed-a-allam/ai-skills/releases/tag/bioinfo-study-notes-v1.0.0" target="_blank" rel="noopener">GitHub</a>
             </p>
           </article>
 
-          <article class="card">
-            <p class="card-meta"><span data-lang="en">AI Skill · Email · v1.0.0</span><span data-lang="ar">مهارة ذكاء اصطناعي · بريد · <bdi>v1.0.0</bdi></span></p>
-            <h3><span data-lang="en">Gmail Eisenhower Triage</span><span data-lang="ar">فرز بريد <bdi>Gmail</bdi> بمصفوفة أيزنهاور</span></h3>
-            <p data-lang="en">Safe, label-only Gmail inbox sorter using two-pass Eisenhower classification with Dry-Run preview and zero delete/send risk.</p>
-            <p data-lang="ar">فرز آمن لبريد <bdi>Gmail</bdi> بالتصنيفات فقط وفق مصفوفة أيزنهاور مع معاينة مسبقة ودون أي حذف أو إرسال.</p>
-            <ul class="tags" dir="ltr"><li>SKILL.md</li><li>Gmail</li><li>Eisenhower</li><li>Productivity</li></ul>
+          <article class="card" data-skill-cat="obsidian">
+            <div class="skill-card-head">
+              <span class="badge"><span data-lang="en">Obsidian &amp; Knowledge</span><span data-lang="ar">المعرفة و<bdi>Obsidian</bdi></span></span>
+              <span class="skill-version" dir="ltr">v1.0.0</span>
+            </div>
+            <h3><span data-lang="en">Obsidian Lecture Map</span><span data-lang="ar">خريطة المحاضرات لـ <bdi>Obsidian</bdi></span></h3>
+            <p data-lang="en">Converts raw Arabic or bilingual lecture transcripts into structured Obsidian notes with Callouts, tables, and quote safety.</p>
+            <p data-lang="ar">تحوّل نصوص المحاضرات العربية وثنائية اللغة إلى ملاحظات <bdi>Obsidian</bdi> منظّمة مع حفظ صوت المتحدث وسلامة الاقتباسات.</p>
+            <ul class="tags" dir="ltr"><li>Obsidian</li><li>Arabic</li><li>Lectures</li></ul>
             <p class="card-link">
-              <a class="btn btn-primary" href="https://github.com/ahmed-a-allam/ai-skills/releases/download/gmail-eisenhower-triage-v1.0.0/gmail-eisenhower-triage.zip" target="_blank" rel="noopener"><span data-lang="en">Download</span><span data-lang="ar">تحميل</span></a>
-              <a class="btn btn-ghost" href="https://github.com/ahmed-a-allam/ai-skills/releases/tag/gmail-eisenhower-triage-v1.0.0" target="_blank" rel="noopener">GitHub</a>
+              <a class="btn btn-primary" href="https://github.com/ahmed-a-allam/ai-skills/releases/download/obsidian-lecture-map-v1.0.0/obsidian-lecture-map.zip" target="_blank" rel="noopener"><span data-lang="en">Download</span><span data-lang="ar">تحميل</span></a>
+              <a class="btn btn-ghost" href="https://github.com/ahmed-a-allam/ai-skills/releases/tag/obsidian-lecture-map-v1.0.0" target="_blank" rel="noopener">GitHub</a>
             </p>
           </article>
 
-          <article class="card">
-            <p class="card-meta"><span data-lang="en">AI Skill · Minimalism · v1.0.0</span><span data-lang="ar">مهارة ذكاء اصطناعي · تبسيط رقمي · <bdi>v1.0.0</bdi></span></p>
+          <article class="card" data-skill-cat="obsidian">
+            <div class="skill-card-head">
+              <span class="badge"><span data-lang="en">Obsidian &amp; Knowledge</span><span data-lang="ar">المعرفة و<bdi>Obsidian</bdi></span></span>
+              <span class="skill-version" dir="ltr">v1.0.0</span>
+            </div>
             <h3><span data-lang="en">Chat to Obsidian</span><span data-lang="ar">تفريغ المحادثات إلى <bdi>Obsidian</bdi></span></h3>
             <p data-lang="en">Drains long AI chats into durable Obsidian knowledge notes across 5 specialized modes before archiving or deleting them.</p>
             <p data-lang="ar">تستخلص المعرفة الدائمة من محادثات الذكاء الاصطناعي الطويلة إلى <bdi>Obsidian</bdi> عبر 5 أوضاع متخصصة.</p>
-            <ul class="tags" dir="ltr"><li>SKILL.md</li><li>Obsidian</li><li>Minimalism</li><li>Notes</li></ul>
+            <ul class="tags" dir="ltr"><li>Obsidian</li><li>Minimalism</li><li>Notes</li></ul>
             <p class="card-link">
               <a class="btn btn-primary" href="https://github.com/ahmed-a-allam/ai-skills/releases/download/chat-to-obsidian-v1.0.0/chat-to-obsidian.zip" target="_blank" rel="noopener"><span data-lang="en">Download</span><span data-lang="ar">تحميل</span></a>
               <a class="btn btn-ghost" href="https://github.com/ahmed-a-allam/ai-skills/releases/tag/chat-to-obsidian-v1.0.0" target="_blank" rel="noopener">GitHub</a>
             </p>
           </article>
 
-          <article class="card">
-            <p class="card-meta"><span data-lang="en">AI Skill · Productivity · v1.0.0</span><span data-lang="ar">مهارة ذكاء اصطناعي · إنتاجية · <bdi>v1.0.0</bdi></span></p>
+          <article class="card" data-skill-cat="productivity">
+            <div class="skill-card-head">
+              <span class="badge"><span data-lang="en">Productivity &amp; Writing</span><span data-lang="ar">الإنتاجية والكتابة</span></span>
+              <span class="skill-version" dir="ltr">v1.0.0</span>
+            </div>
+            <h3><span data-lang="en">Gmail Eisenhower Triage</span><span data-lang="ar">فرز بريد <bdi>Gmail</bdi> بمصفوفة أيزنهاور</span></h3>
+            <p data-lang="en">Safe, label-only Gmail inbox sorter using two-pass Eisenhower classification with Dry-Run preview and zero delete/send risk.</p>
+            <p data-lang="ar">فرز آمن لبريد <bdi>Gmail</bdi> بالتصنيفات فقط وفق مصفوفة أيزنهاور مع معاينة مسبقة ودون أي حذف أو إرسال.</p>
+            <ul class="tags" dir="ltr"><li>Gmail</li><li>Eisenhower</li><li>Productivity</li></ul>
+            <p class="card-link">
+              <a class="btn btn-primary" href="https://github.com/ahmed-a-allam/ai-skills/releases/download/gmail-eisenhower-triage-v1.0.0/gmail-eisenhower-triage.zip" target="_blank" rel="noopener"><span data-lang="en">Download</span><span data-lang="ar">تحميل</span></a>
+              <a class="btn btn-ghost" href="https://github.com/ahmed-a-allam/ai-skills/releases/tag/gmail-eisenhower-triage-v1.0.0" target="_blank" rel="noopener">GitHub</a>
+            </p>
+          </article>
+
+          <article class="card" data-skill-cat="productivity">
+            <div class="skill-card-head">
+              <span class="badge"><span data-lang="en">Productivity &amp; Writing</span><span data-lang="ar">الإنتاجية والكتابة</span></span>
+              <span class="skill-version" dir="ltr">v1.0.0</span>
+            </div>
             <h3><span data-lang="en">Life Coach</span><span data-lang="ar">مدرّب الإنتاجية الواعي بالطاقة (<bdi>Life Coach</bdi>)</span></h3>
             <p data-lang="en">Energy-aware daily triage (Eisenhower × 4-level Energy/Health) paired with gentle GROW coaching and 2–10 minute Kaizen steps.</p>
             <p data-lang="ar">ترتيب مهام يومي يراعي مستوى الطاقة والصحة مع إرشاد <bdi>GROW</bdi> وخطوات <bdi>Kaizen</bdi> صغيرة قابلة للتنفيذ.</p>
-            <ul class="tags" dir="ltr"><li>SKILL.md</li><li>GROW</li><li>Kaizen</li><li>Wellbeing</li></ul>
+            <ul class="tags" dir="ltr"><li>GROW</li><li>Kaizen</li><li>Wellbeing</li></ul>
             <p class="card-link">
               <a class="btn btn-primary" href="https://github.com/ahmed-a-allam/ai-skills/releases/download/life-coach-v1.0.0/life-coach.zip" target="_blank" rel="noopener"><span data-lang="en">Download</span><span data-lang="ar">تحميل</span></a>
               <a class="btn btn-ghost" href="https://github.com/ahmed-a-allam/ai-skills/releases/tag/life-coach-v1.0.0" target="_blank" rel="noopener">GitHub</a>
             </p>
           </article>
 
-          <article class="card">
-            <p class="card-meta"><span data-lang="en">AI Skill · Writing · v1.0.0</span><span data-lang="ar">مهارة ذكاء اصطناعي · تحرير عربي · <bdi>v1.0.0</bdi></span></p>
+          <article class="card" data-skill-cat="productivity">
+            <div class="skill-card-head">
+              <span class="badge"><span data-lang="en">Productivity &amp; Writing</span><span data-lang="ar">الإنتاجية والكتابة</span></span>
+              <span class="skill-version" dir="ltr">v1.0.0</span>
+            </div>
             <h3><span data-lang="en">Arabic Editor</span><span data-lang="ar">المدقّق والمحرّر العربي (<bdi>Arabic Editor</bdi>)</span></h3>
             <p data-lang="en">Dual-layer Arabic copy editor separating strict zero-style-change linguistic proofreading from optional literary suggestions.</p>
             <p data-lang="ar">مدقّق عربي مزدوج الطبقة يفصل التدقيق اللغوي الصارم دون المساس بالأسلوب عن الاقتراحات الأدبية الاختيارية.</p>
-            <ul class="tags" dir="ltr"><li>SKILL.md</li><li>Arabic</li><li>Editing</li><li>Proofreading</li></ul>
+            <ul class="tags" dir="ltr"><li>Arabic</li><li>Editing</li><li>Proofreading</li></ul>
             <p class="card-link">
               <a class="btn btn-primary" href="https://github.com/ahmed-a-allam/ai-skills/releases/download/arabic-editor-v1.0.0/arabic-editor.zip" target="_blank" rel="noopener"><span data-lang="en">Download</span><span data-lang="ar">تحميل</span></a>
               <a class="btn btn-ghost" href="https://github.com/ahmed-a-allam/ai-skills/releases/tag/arabic-editor-v1.0.0" target="_blank" rel="noopener">GitHub</a>
+            </p>
+          </article>
+
+          <article class="card" data-skill-cat="system">
+            <div class="skill-card-head">
+              <span class="badge"><span data-lang="en">System &amp; Windows</span><span data-lang="ar">النظام وويندوز</span></span>
+              <span class="skill-version" dir="ltr">v1.0.0</span>
+            </div>
+            <h3><span data-lang="en">Windows Lean Tune</span><span data-lang="ar">تحسين وتنظيف ويندوز (<bdi>Windows Lean Tune</bdi>)</span></h3>
+            <p data-lang="en">Zero-harm Windows C: cache cleaner, Downloads offloader, and startup trimmer with read-only audit and automatic undo.ps1 rollback.</p>
+            <p data-lang="ar">تنظيف آمن لكاش قرص <bdi>C:</bdi> ونقل ملفات التحميل وإيقاف برامج بدء التشغيل الزائدة مع فحص مسبق وسكربت تراجع <bdi>undo.ps1</bdi>.</p>
+            <ul class="tags" dir="ltr"><li>Windows</li><li>PowerShell</li><li>Optimization</li></ul>
+            <p class="card-link">
+              <a class="btn btn-primary" href="https://github.com/ahmed-a-allam/ai-skills/releases/download/windows-lean-tune-v1.0.0/windows-lean-tune.zip" target="_blank" rel="noopener"><span data-lang="en">Download</span><span data-lang="ar">تحميل</span></a>
+              <a class="btn btn-ghost" href="https://github.com/ahmed-a-allam/ai-skills/releases/tag/windows-lean-tune-v1.0.0" target="_blank" rel="noopener">GitHub</a>
             </p>
           </article>
         </div>
@@ -729,6 +788,19 @@
       applyLang(lang());
       langBtn.addEventListener("click", function () {
         applyLang(lang() === "ar" ? "en" : "ar");
+      });
+
+      /* ---------- AI Skills category filter ---------- */
+      var filterBtns = Array.prototype.slice.call(document.querySelectorAll("[data-skill-filter]"));
+      var skillCards = Array.prototype.slice.call(document.querySelectorAll("#ai-skills-grid [data-skill-cat]"));
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var cat = btn.getAttribute("data-skill-filter");
+          filterBtns.forEach(function (b) { b.setAttribute("aria-pressed", String(b === btn)); });
+          skillCards.forEach(function (card) {
+            card.hidden = cat !== "all" && card.getAttribute("data-skill-cat") !== cat;
+          });
+        });
       });
     })();
   </script>

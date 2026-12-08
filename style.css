@@ -587,3 +587,20 @@ html[lang="ar"] .badge { letter-spacing: 0; font-size: .82rem; }
   border: 1px solid var(--border); border-radius: 999px; color: var(--muted); background: var(--bg-alt);
 }
 .card .app-logo.app-logo-dark { background: #000; border-color: #000; }
+
+/* ---------- AI Skills category filter & card header ---------- */
+.skill-filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.filter-pill {
+  display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: .9rem; font-weight: 600;
+  cursor: pointer; padding: 7px 14px; border-radius: 999px;
+  background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+  transition: background-color .15s, border-color .15s, color .15s;
+}
+.filter-pill:hover { border-color: var(--accent); color: var(--text); }
+.filter-pill[aria-pressed="true"] { background: var(--btn-bg); color: var(--btn-text); border-color: var(--btn-bg); }
+.filter-count { font-family: var(--font-en); font-size: .78rem; opacity: .82; }
+:root[data-theme="contrast"] .filter-pill { border-width: 2px; }
+
+.skill-card-head { display: flex; align-items: center; justify-content: space-between; gap: 8px; margin-bottom: 12px; }
+.skill-version { font-family: var(--font-en); font-size: .78rem; font-weight: 600; color: var(--muted); }
+.card[hidden] { display: none; }
